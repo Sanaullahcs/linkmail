@@ -5,7 +5,7 @@ A full-stack email outreach app. It finds contact emails for a search, sends mes
 ## Features
 
 - Sign up and sign in with JWT authentication
-- Search for contact emails by keyword and location
+- Search for contact emails by role, country and state
 - Send emails through Nodemailer
 - Email history per account
 - Export results to Excel
